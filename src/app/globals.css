@@ -1,26 +1,184 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #060a11;
+  --background-elevated: #0b111b;
+  --surface: #141b2a;
+  --surface-hover: #1c2536;
+  --border: #2c384c;
+  --border-subtle: #1a2333;
+  --foreground: #f5f7fb;
+  --foreground-muted: #9aa5ba;
+  --foreground-subtle: #71809a;
+  --accent: #4d96ff;
+  --accent-hover: #73adff;
+  --accent-soft: rgba(77, 150, 255, 0.16);
+  --accent-glow: rgba(77, 150, 255, 0.38);
+  --success: #3ecf8e;
+  --danger: #f87171;
+  --radius-card: 1.25rem;
+  --radius-control: 0.75rem;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-background-elevated: var(--background-elevated);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
   --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-foreground-subtle: var(--foreground-subtle);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-glow: var(--accent-glow);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
   --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-syne);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  letter-spacing: -0.01em;
+  line-height: 1.65;
+}
+
+::selection {
+  background: rgba(77, 150, 255, 0.38);
+  color: var(--foreground);
+}
+
+.ambient-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 52px 52px;
+  mask-image: radial-gradient(ellipse at center, black 10%, transparent 72%);
+}
+
+.ambient-noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  opacity: 0.035;
+  mix-blend-mode: soft-light;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.section-shell {
+  padding-block: 3.75rem;
+  position: relative;
+}
+
+@media (min-width: 640px) {
+  .section-shell {
+    padding-block: 5.25rem;
+  }
+}
+
+.section-atmosphere {
+  position: relative;
+  isolation: isolate;
+}
+
+.section-atmosphere::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(
+      ellipse 70% 55% at 12% 0%,
+      rgba(77, 150, 255, 0.08),
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse 50% 40% at 92% 30%,
+      rgba(77, 150, 255, 0.05),
+      transparent 55%
+    );
+}
+
+.surface-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background-color: var(--surface);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.surface-card:hover {
+  border-color: color-mix(in srgb, var(--border) 70%, var(--accent) 30%);
+}
+
+.surface-panel {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background-color: var(--background-elevated);
+}
+
+.eyebrow {
+  margin-bottom: 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.prose-muted {
+  color: var(--foreground-muted);
+  font-size: 1.02rem;
+  line-height: 1.75;
+}
+
+.media-sheen {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.08) 48%,
+    transparent 62%
+  );
+  opacity: 0;
+  transform: translateX(-30%);
+  transition:
+    opacity 0.45s ease,
+    transform 0.65s ease;
+}
+
+.group:hover .media-sheen {
+  opacity: 1;
+  transform: translateX(30%);
 }

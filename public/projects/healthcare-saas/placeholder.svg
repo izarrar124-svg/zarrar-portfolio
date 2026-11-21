@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#121826"/>
+  <defs>
+    <radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 420) rotate(90) scale(520 640)">
+      <stop stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect x="120" y="140" width="1360" height="720" rx="28" stroke="#243044" stroke-width="2" fill="#161E2E"/>
+  <circle cx="800" cy="430" r="48" stroke="#3B82F6" stroke-width="2" fill="rgba(59,130,246,0.12)"/>
+  <path d="M780 430h40M800 410v40" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+  <text x="800" y="540" text-anchor="middle" fill="#F3F5F9" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="600">Healthcare SaaS</text>
+  <text x="800" y="590" text-anchor="middle" fill="#9AA3B5" font-family="Segoe UI, Arial, sans-serif" font-size="22">Case study details coming soon</text>
+</svg>
