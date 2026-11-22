@@ -195,6 +195,51 @@ export const projects: Project[] = [
         "Designed and developed as a content-rich marketing site with strong visual hierarchy, catalogue organisation and practical contact pathways for buyers.",
     },
   },
+  {
+    slug: "doxcta",
+    name: "Doxcta",
+    category: "Marketing Website",
+    shortDescription:
+      "A modern marketing website for Doxcta — an executive operations partner helping founders hand off inbox, calendar and day-to-day ops with documented systems.",
+    thumbnail: {
+      src: "/projects/doxcta/hero.png",
+      alt: "Doxcta website homepage — focus on growth, we'll handle the operations",
+    },
+    gallery: [
+      {
+        src: "/projects/doxcta/hero.png",
+        alt: "Doxcta homepage hero and primary call to action",
+      },
+    ],
+    technologies: ["Next.js", "React"],
+    role: "Front-End Web Developer",
+    url: "https://www.doxcta.com",
+    featured: true,
+    status: "live",
+    caseStudy: {
+      overview:
+        "Doxcta is a public marketing site for an executive operations partner. It positions managed support for inbox, calendar, meetings, CRM and customer support — with clear services, industries, pricing paths and discovery-call conversion.",
+      problem:
+        "Founders drowning in operations need a credible web presence that explains managed executive support, differentiates from freelancers or full-time hires, and makes it easy to book a discovery call.",
+      objectives: [
+        "Communicate Doxcta’s managed operations offering clearly",
+        "Organise services and industry contexts for founders and growing teams",
+        "Drive discovery calls and contact enquiries with a focused conversion path",
+      ],
+      solution:
+        "The site uses a dark, high-contrast marketing experience with service and industry pages, process storytelling, FAQ, contact forms and strong primary CTAs around booking a discovery call.",
+      features: [
+        "Hero messaging and conversion CTAs for discovery calls",
+        "Six core service workflows including inbox, calendar and CRM",
+        "Industry pages for founders, agencies, SaaS, healthcare and more",
+        "How-we-work process, FAQ and contact / booking flows",
+      ],
+      contribution:
+        "I worked on building and refining the Doxcta website experience, focusing on responsive front-end delivery, clear information architecture and conversion-oriented UX.",
+      approach:
+        "Delivered as a modern marketing site with strong visual hierarchy, structured service and industry content, and practical paths from discovery to contact.",
+    },
+  },
 ];
 
 export function getProjectBySlug(slug: string): Project | undefined {
