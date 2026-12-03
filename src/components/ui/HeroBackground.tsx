@@ -15,12 +15,12 @@ export function HeroBackground() {
 
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_-10%,rgba(77,150,255,0.22),transparent_55%)]" />
-      <div className="absolute inset-0 ambient-grid opacity-40" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_-10%,rgba(77,150,255,0.2),transparent_55%)]" />
+      <div className="absolute inset-0 ambient-grid opacity-35" />
       <div className="absolute inset-0 ambient-noise" />
-      <div className="absolute -top-24 left-1/2 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(77,150,255,0.28),transparent_68%)] blur-3xl" />
-      <div className="absolute top-24 -right-20 h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(77,150,255,0.14),transparent_70%)] blur-3xl" />
-      <div className="absolute bottom-[-10%] left-[-5%] h-96 w-96 rounded-full bg-[radial-gradient(circle,rgba(77,150,255,0.1),transparent_70%)] blur-3xl" />
+      <div className="absolute -top-24 left-1/2 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(77,150,255,0.24),transparent_68%)] blur-3xl" />
+      <div className="absolute top-28 -right-24 h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.08),transparent_70%)] blur-3xl" />
+      <div className="absolute bottom-[-12%] left-[-6%] h-96 w-96 rounded-full bg-[radial-gradient(circle,rgba(77,150,255,0.1),transparent_70%)] blur-3xl" />
 
       {animate ? (
         <>
