@@ -60,10 +60,10 @@ export function Header() {
             : "border-transparent bg-transparent",
         )}
       >
-        <Container className="flex h-[3.75rem] items-center justify-between gap-3">
+        <Container className="header-bar">
           <Link
             href="/#home"
-            className="group flex min-w-0 items-center gap-3"
+            className="header-identity group"
             onClick={() => {
               setOpen(false);
               setPaletteOpen(false);
@@ -79,25 +79,25 @@ export function Header() {
                 priority
               />
             </span>
-            <span className="min-w-0">
+            <span className="header-identity-text min-w-0">
               <span className="block truncate font-display text-[0.95rem] font-bold tracking-tight text-foreground transition-opacity group-hover:opacity-90">
                 {siteConfig.name}
               </span>
-              <span className="hidden truncate text-[0.68rem] text-foreground-subtle sm:block">
+              <span className="header-identity-role truncate text-[0.68rem] text-foreground-subtle">
                 {siteConfig.role}
               </span>
             </span>
           </Link>
 
-          <div className="flex items-center gap-2">
-            <AvailabilityBadge className="hidden lg:inline-flex" />
+          <div className="header-actions">
+            <AvailabilityBadge className="header-availability" />
             <button
               type="button"
               onClick={() => {
                 setPaletteOpen(true);
                 setOpen(false);
               }}
-              className="hidden items-center gap-2 rounded-lg border border-border bg-surface/80 px-3 py-1.5 text-xs text-foreground-muted transition-colors hover:border-accent/40 hover:text-foreground md:inline-flex"
+              className="header-jump hidden items-center gap-2 rounded-lg border border-border bg-surface/80 px-3 py-1.5 text-xs text-foreground-muted transition-colors hover:border-accent/40 hover:text-foreground md:inline-flex"
               aria-label="Open command menu"
             >
               <Command className="h-3.5 w-3.5" aria-hidden />
@@ -106,7 +106,7 @@ export function Header() {
                 ⌘K
               </kbd>
             </button>
-            <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Primary">
+            <nav className="header-nav hidden items-center gap-0.5" aria-label="Primary">
               {siteConfig.nav.map((item) => (
                 <Link
                   key={item.href}
@@ -119,7 +119,7 @@ export function Header() {
             </nav>
             <button
               type="button"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-surface text-foreground transition-colors hover:bg-surface-hover xl:hidden"
+              className="header-menu inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-surface text-foreground transition-colors hover:bg-surface-hover"
               aria-expanded={open}
               aria-controls="mobile-nav"
               aria-label={open ? "Close menu" : "Open menu"}
@@ -136,7 +136,7 @@ export function Header() {
         <div
           id="mobile-nav"
           className={cn(
-            "border-t border-border bg-background/95 backdrop-blur-xl xl:hidden",
+            "border-t border-border bg-background/95 backdrop-blur-xl",
             open ? "block" : "hidden",
           )}
         >

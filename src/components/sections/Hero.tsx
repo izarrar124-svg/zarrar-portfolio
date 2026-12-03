@@ -4,6 +4,11 @@ import { Mail } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import {
+  briefingCardStyle,
+  briefingStageStyle,
+  FloatingHeaderTools,
+} from "@/components/layout/FloatingHeaderTools";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { HeroBackground } from "@/components/ui/HeroBackground";
@@ -56,7 +61,7 @@ function OpsBriefingPanel() {
     : siteConfig.location;
 
   return (
-    <aside className="surface-panel relative overflow-hidden p-5 sm:p-6">
+    <aside className="surface-panel relative z-[2] overflow-hidden bg-background-elevated p-5 sm:p-6 shadow-[0_24px_60px_-28px_rgba(0,0,0,0.85)]">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(77,150,255,0.12),transparent_55%)]" />
       <div className="relative">
         <div className="flex items-start justify-between gap-4">
@@ -131,15 +136,15 @@ export function Hero() {
       className="relative isolate overflow-hidden border-b border-border"
     >
       <HeroBackground />
-      <Container className="relative flex min-h-[calc(100vh-3.75rem)] flex-col justify-center py-16 sm:py-20">
+      <Container className="hero-shell relative">
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(280px,0.85fr)] lg:gap-12">
           <motion.div
             className="max-w-3xl"
             initial={shouldAnimate ? "hidden" : false}
-            animate="show"
+            animate={shouldAnimate ? "show" : false}
             variants={{
               show: {
-                transition: { staggerChildren: shouldAnimate ? 0.09 : 0 },
+                transition: { staggerChildren: 0.09 },
               },
             }}
           >
@@ -238,15 +243,19 @@ export function Hero() {
           </motion.div>
 
           <motion.div
+            style={briefingStageStyle}
             initial={shouldAnimate ? { opacity: 0, y: 28 } : false}
-            animate={{ opacity: 1, y: 0 }}
+            animate={shouldAnimate ? { opacity: 1, y: 0 } : false}
             transition={{
               duration: 0.65,
-              delay: shouldAnimate ? 0.2 : 0,
+              delay: 0.2,
               ease: revealEase,
             }}
           >
-            <OpsBriefingPanel />
+            <FloatingHeaderTools />
+            <div style={briefingCardStyle}>
+              <OpsBriefingPanel />
+            </div>
           </motion.div>
         </div>
 
