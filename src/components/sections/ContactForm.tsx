@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { Button } from "@/components/ui/Button";
@@ -90,7 +90,7 @@ export function ContactForm() {
 
       {state === "success" ? (
         <p className="text-sm text-success" role="status">
-          Thanks — your message was sent successfully. I&apos;ll get back to you
+          Thanks. Your message was sent successfully. I&apos;ll get back to you
           soon.
         </p>
       ) : null}

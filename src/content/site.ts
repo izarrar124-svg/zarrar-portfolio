@@ -22,7 +22,7 @@ export const siteConfig = {
   role: "Infrastructure and Cloud Ops Manager",
   headline: "I build SaaS and infrastructure that businesses run on.",
   intro:
-    "Give me the operational problem — spend, attendance, reporting, uptime — and I'll help ship the product and the platform underneath it: scope, architecture, delivery and the release button.",
+    "Give me the operational problem: spend, attendance, reporting, uptime. I'll help ship the product and the platform underneath it: scope, architecture, delivery and the release button.",
   nav: [
     { label: "Work", href: "/#work", shortcut: "W" },
     { label: "Stack", href: "/#technologies", shortcut: "S" },

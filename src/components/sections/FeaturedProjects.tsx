@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useMemo, useState } from "react";
 import { ProjectCard } from "@/components/projects/ProjectCard";
@@ -31,7 +31,7 @@ export function FeaturedProjects() {
           <SectionHeading
             eyebrow="01 · Work"
             title={`${featured.length} products shipping. Here's the work.`}
-            description="Every frame below is a live product or site — open the browser, read the story, or jump straight to production."
+            description="Every frame below is a live product or site. Open the browser, read the story, or jump straight to production."
           />
         </Reveal>
 

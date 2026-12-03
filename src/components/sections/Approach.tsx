@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { Container } from "@/components/ui/Container";
@@ -12,7 +12,7 @@ const steps = [
     title: "Brief",
     summary: "Scope it in writing first.",
     description:
-      "Clarify the business problem, what ships now, what waits, and what can break — before a single environment is provisioned.",
+      "Clarify the business problem, what ships now, what waits, and what can break before a single environment is provisioned.",
   },
   {
     number: "02",
@@ -26,7 +26,7 @@ const steps = [
     title: "Build",
     summary: "Ship the product surfaces.",
     description:
-      "Design, develop and test the application — loading, empty, error and happy paths included — with small reviewed increments.",
+      "Design, develop and test the application, including loading, empty, error and happy paths, with small reviewed increments.",
   },
   {
     number: "04",

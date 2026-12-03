@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -67,7 +67,7 @@ export function About() {
                 </p>
                 <p>
                   I help deliver and operate production products such as Xorora
-                  Procure and Xorora Punch — covering environment setup,
+                  Procure and Xorora Punch, covering environment setup,
                   deployment, uptime, security and support. My work spans AWS
                   and Google Cloud, monitoring, access control and the product
                   workflows teams rely on every day.

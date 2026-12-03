@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useRef, useState } from "react";
 import { Container } from "@/components/ui/Container";
@@ -215,7 +215,7 @@ export function Technologies() {
           <SectionHeading
             eyebrow="02 · Stack"
             title="Ask my machine what I use."
-            description="A working terminal for the stack. It already ran `infra doctor` — try `ls stack`, `open Cloud & Infrastructure`, or the one recruiters like."
+            description="A working terminal for the stack. It already ran `infra doctor`. Try `ls stack`, `open Cloud & Infrastructure`, or the one recruiters like."
           />
         </Reveal>
 

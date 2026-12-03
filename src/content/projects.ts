@@ -6,7 +6,7 @@ export const projects: Project[] = [
     name: "Xorora Procure",
     category: "Spend Management SaaS",
     shortDescription:
-      "Purchase requests, sequential approvals and completed spend in one place — with a RAG spend assistant grounded in live ledger and report data.",
+      "Purchase requests, sequential approvals and completed spend in one place, with a RAG spend assistant grounded in live ledger and report data.",
     thumbnail: {
       src: "/projects/xorora-procure/hero.png",
       alt: "Xorora Procure marketing site and product dashboard overview",
@@ -28,9 +28,9 @@ export const projects: Project[] = [
     status: "live",
     caseStudy: {
       overview:
-        "Xorora Procure is a procurement and spend management SaaS product for raising purchase requests, running sequential approvals, recording completed purchases and reviewing spend — with an in-product RAG assistant for questions grounded in the organisation’s live ledger and report context.",
+        "Xorora Procure is a procurement and spend management SaaS product for raising purchase requests, running sequential approvals, recording completed purchases and reviewing spend, with an in-product RAG assistant for questions grounded in the organisation’s live ledger and report context.",
       problem:
-        "Purchasing teams often chase request details over email, lose visibility in approval chains, and keep completed spend stuck in spreadsheets — making it harder for finance and leadership to see where money is going.",
+        "Purchasing teams often chase request details over email, lose visibility in approval chains, and keep completed spend stuck in spreadsheets, making it harder for finance and leadership to see where money is going.",
       objectives: [
         "Keep purchase requests, approvals and recorded spend visible in one product",
         "Support sequential approval workflows based on organisation setup",
@@ -56,7 +56,7 @@ export const projects: Project[] = [
     name: "Xorora Punch",
     category: "Workforce & Attendance SaaS",
     shortDescription:
-      "Attendance and payroll support for real shift work — biometric sync, geofenced check-in, leave, compensation sheets and branded salary slips.",
+      "Attendance and payroll support for real shift work: biometric sync, geofenced check-in, leave, compensation sheets and branded salary slips.",
     thumbnail: {
       src: "/projects/xorora-punch/hero.png",
       alt: "Xorora Punch attendance product homepage",
@@ -64,7 +64,7 @@ export const projects: Project[] = [
     gallery: [
       {
         src: "/projects/xorora-punch/hero.png",
-        alt: "Xorora Punch — Attendance built for real shift work",
+        alt: "Xorora Punch: Attendance built for real shift work",
       },
     ],
     technologies: ["Next.js", "React", "PostgreSQL"],
@@ -76,7 +76,7 @@ export const projects: Project[] = [
       overview:
         "Xorora Punch is an attendance and workforce SaaS product built for shift-based teams. It brings punches, leave, compensation sheets, salary slips and HR reporting into one place, timed in Pakistan Standard Time (Asia/Karachi).",
       problem:
-        "Shift-based organisations often split attendance, leave and payroll prep across machines, spreadsheets and disconnected tools — making check-ins, deductions and month-end slips harder to keep accurate and visible.",
+        "Shift-based organisations often split attendance, leave and payroll prep across machines, spreadsheets and disconnected tools, making check-ins, deductions and month-end slips harder to keep accurate and visible.",
       objectives: [
         "Support reliable attendance capture for real shift schedules",
         "Connect punches, leave and payroll-ready sheets in one workspace",
@@ -96,7 +96,7 @@ export const projects: Project[] = [
       contribution:
         "I worked on building and refining the attendance product experience and supporting workflows for check-in, leave and payroll-ready outputs.",
       approach:
-        "Delivered as a signed-in workforce application with clear onboarding — sign in, link employee number, then start tracking — and a focus on operational HR workflows rather than marketing-only presentation.",
+        "Delivered as a signed-in workforce application with clear onboarding: sign in, link employee number, then start tracking, with a focus on operational HR workflows rather than marketing-only presentation.",
     },
   },
   {
@@ -112,7 +112,7 @@ export const projects: Project[] = [
     gallery: [
       {
         src: "/projects/opervia/hero.png",
-        alt: "Opervia marketing site hero — Operations reporting kept in one place",
+        alt: "Opervia marketing site hero: Operations reporting kept in one place",
       },
       {
         src: "/projects/opervia/dashboard.png",
@@ -128,14 +128,14 @@ export const projects: Project[] = [
       overview:
         "Opervia is operations reporting software for multi-location teams. Operators import reports or enter rows manually; Opervia validates the data, stores durable facts and surfaces labor-efficiency insights across every site.",
       problem:
-        "Multi-location teams often keep productivity and payroll in separate conversations — system exports, timecards and spreadsheets that leadership still reconciles by hand — so labor efficiency and location opportunities stay opaque.",
+        "Multi-location teams often keep productivity and payroll in separate conversations: system exports, timecards and spreadsheets that leadership still reconciles by hand, so labor efficiency and location opportunities stay opaque.",
       objectives: [
         "Keep multi-location productivity and labor data in one analytics layer",
         "Support CSV import and manual entry with validation before commit",
         "Surface dashboards, trends, location breakdowns and attention queues",
       ],
       solution:
-        "Opervia acts as an analytics layer rather than replacing source systems or payroll processors. Teams export or enter data, choose a location, validate, then use dashboards for productivity, payroll efficiency and labor vs output — with industry packs such as healthcare, restaurants, automotive and retail.",
+        "Opervia acts as an analytics layer rather than replacing source systems or payroll processors. Teams export or enter data, choose a location, validate, then use dashboards for productivity, payroll efficiency and labor vs output, with industry packs such as healthcare, restaurants, automotive and retail.",
       features: [
         "Dashboard with summary cards, trends, location breakdowns and needs attention",
         "CSV import and manual entry into one validation pipeline",
@@ -163,7 +163,7 @@ export const projects: Project[] = [
     gallery: [
       {
         src: "/projects/crest-led/hero.png",
-        alt: "Crest LED — Every Site. Lit Right.",
+        alt: "Crest LED: Every Site. Lit Right.",
       },
     ],
     technologies: ["Next.js", "React"],
@@ -182,7 +182,7 @@ export const projects: Project[] = [
         "Provide clear paths to explore products and request a quote",
       ],
       solution:
-        "The site uses a dark, product-led marketing experience with catalogue browsing, case study storytelling, manufacturer narrative and enquiry forms — helping visitors move from discovery to contact.",
+        "The site uses a dark, product-led marketing experience with catalogue browsing, case study storytelling, manufacturer narrative and enquiry forms, helping visitors move from discovery to contact.",
       features: [
         "Product catalogue browsable by category, application and warranty",
         "Installation case studies across industries",
@@ -200,10 +200,10 @@ export const projects: Project[] = [
     name: "Doxcta",
     category: "Marketing Website",
     shortDescription:
-      "A modern marketing website for Doxcta — an executive operations partner helping founders hand off inbox, calendar and day-to-day ops with documented systems.",
+      "A modern marketing website for Doxcta, an executive operations partner helping founders hand off inbox, calendar and day to day ops with documented systems.",
     thumbnail: {
       src: "/projects/doxcta/hero.png",
-      alt: "Doxcta website homepage — focus on growth, we'll handle the operations",
+        alt: "Doxcta website homepage: focus on growth, we'll handle the operations",
     },
     gallery: [
       {
@@ -218,7 +218,7 @@ export const projects: Project[] = [
     status: "live",
     caseStudy: {
       overview:
-        "Doxcta is a public marketing site for an executive operations partner. It positions managed support for inbox, calendar, meetings, CRM and customer support — with clear services, industries, pricing paths and discovery-call conversion.",
+        "Doxcta is a public marketing site for an executive operations partner. It positions managed support for inbox, calendar, meetings, CRM and customer support, with clear services, industries, pricing paths and discovery-call conversion.",
       problem:
         "Founders drowning in operations need a credible web presence that explains managed executive support, differentiates from freelancers or full-time hires, and makes it easy to book a discovery call.",
       objectives: [

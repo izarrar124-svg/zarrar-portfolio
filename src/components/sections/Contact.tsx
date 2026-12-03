@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { Check, Copy, Mail, Phone } from "lucide-react";
 import { useState } from "react";
@@ -124,7 +124,7 @@ export function Contact() {
               <p className="eyebrow">Send a message</p>
               <p className="mb-5 text-sm text-foreground-muted">
                 Prefer a form? Tell me about the role, product or infrastructure
-                problem — I&apos;ll take it from there.
+                problem. I&apos;ll take it from there.
               </p>
               <ContactForm />
             </div>
